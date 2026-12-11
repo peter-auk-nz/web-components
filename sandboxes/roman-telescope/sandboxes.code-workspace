@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../learning"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "sandboxes",
+		"cSpell.language": "en-GB"
+	}
+}
