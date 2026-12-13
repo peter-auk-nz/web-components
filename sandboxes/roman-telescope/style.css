@@ -80,3 +80,22 @@ figcaption {
     margin-top: 0.5rem;
     font-style: italic
 }
+
+figure {
+    max-width: 900px; /* stops the figure from growing wider than 900px */
+    margin: 2rem auto; /* puts equal space on the left and right, which centres it */
+}
+
+figure img {
+    display: block;
+    width: 100%; /* makes the picture fill the figure's width and keeps it proportions, so it shrinks on a small screen too */
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px; /* rounds the corners of the image */
+}
+
+figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
