@@ -7,3 +7,18 @@ body {
     font-family: Georgia, serif;
     text-align: center;
 }
+
+img {
+    display: block;
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: 8px;
+}
+
+.credit {
+    font-size: 0.85rem;
+    color: #b8c4d8;
+    margin-top: 1rem;
+}
